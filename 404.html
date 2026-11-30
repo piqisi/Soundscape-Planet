@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>栖声星球</title>
+<script>
+  const base = '/Soundscape-Planet/';
+  if (location.pathname.startsWith(base) && location.pathname !== base) {
+    location.replace(base + '?__pages_route=' + encodeURIComponent(location.pathname + location.search + location.hash));
+  }
+</script>
+<a href="/Soundscape-Planet/">栖声星球 · Soundscape Planet</a>
+</html>

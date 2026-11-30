@@ -1,0 +1,1 @@
+import{n as e}from"./dateFormat-DxDxBa55.js";function t(t){return e(t,{year:`numeric`,month:`numeric`,day:`numeric`,hour:`numeric`,minute:`numeric`,second:`numeric`})}export{t};

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-KBq-msBo.js";import t from"./DreamyCoreBuildingsPage-Dz0r9uIo.js";var n=e();function r(){return(0,n.jsx)(t,{tuning:!0})}export{r as default};

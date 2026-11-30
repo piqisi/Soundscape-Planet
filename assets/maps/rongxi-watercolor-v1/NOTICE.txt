@@ -1,0 +1,40 @@
+榕汐声景地图底图 v0.4 — 来源与许可说明
+
+地图数据 © OpenStreetMap contributors
+OpenStreetMap 数据按 Open Data Commons Open Database License (ODbL) 1.0 提供。
+版权与署名：https://www.openstreetmap.org/copyright
+ODbL 1.0：https://opendatacommons.org/licenses/odbl/1-0/
+
+外围矢量数据：OpenFreeMap · © OpenMapTiles · Data from OpenStreetMap。
+OpenFreeMap：https://openfreemap.org/
+OpenMapTiles：https://www.openmaptiles.org/
+原始 TileJSON 的署名、离线瓦片与每片校验记录保存在：
+experiments/lingnan-map-lab/data/expansion-v03/
+本次复用现有离线数据；网页运行时不请求瓦片、定位、地理编码或任何外部地图服务。
+
+可复现数据与制作源：
+experiments/lingnan-map-lab/data/source-region.geojson（技术源，保留来源标签）
+experiments/lingnan-map-lab/data/map.geojson（去真实名称的离线渲染数据）
+experiments/lingnan-map-lab/data/provenance.json（来源日期、几何边界与 SHA-256）
+experiments/lingnan-map-lab/scene.mjs / illustrations.mjs（原创程序化表现）
+scripts/map-style/build-rongxi-map.mjs（本成品导出器）
+src/features/map-desktop/rongxiPalette.ts（独立表现配色与逐色映射）
+本目录 provenance.json 列出制作输入和三档成品的 SHA-256。ODbL 所要求的数据库来源及后续分发义务仍适用；以上 OSM 数据不得标为本项目独有数据。
+
+这些 SVG 为地图图形成品。配色、520 棵树、72 栋建筑图符与象征性山丘是项目原创装饰，不是源数据库中真实树木、建筑物或高程测量。图像不携带地图交互、玩家点位、数据库、更换规则或其他页面 UI。
+
+v0.4 仅按用户提供的原声景网页参考配色换色：薄荷绿植被、浅蓝水体、柔黄建筑、少量珊瑚/灰青屋顶、灰青底地与近白路网。逐属性替换 40 个既有颜色，未映射颜色会中止导出。所有地形路径、坐标、图层顺序、透明度、图案、520 棵树与 72 栋建筑完全保留。provenance.json 为每档记录原 v0.3 成品 SHA-256 和替换颜色后的结构摘要，验证几何与装饰结构逐字节一致。public/assets/maps/rongxi-v03/ 原始成品与来源记录保留，不被本导出器写入。
+
+精度与用途边界：
+- 基础数据快照：2026-10-23；外围来自现有 OpenFreeMap 20261018_080001_pt 构建的 z12 瓦片，不能把构建日期称为精确 OSM 快照时间或实地调查日期。
+- 基础范围约 24 × 20 公里，扩展范围约 35 × 30 公里；固定原始局部投影并保持两轴相同比例。
+- 外围瓦片为概化显示几何，片段数量不等于独立 OSM 对象数量；近景细节有限，拼接与时间差可能留下交界。
+- 海面来自保留 9 个岛屿孔洞的原始海岸线及外围真实海面多边形；保育区线仅作源数据图形表现，不代表行政、法定保护区或准确通行边界。
+- 不可用于导航、测绘、生态判断、精确采集定位或行政/法律边界认定；应用上的虚拟声景区域仍沿用应用既有数据契约。
+- 无真实地点名称标签；图形来自真实地理结构，不因此证明玩家到访或声景生态状态。
+
+离线重建：node scripts/map-style/build-rongxi-map.mjs
+只读一致性检查：node scripts/map-style/build-rongxi-map.mjs --check
+只读历史成品检查：node scripts/map-style/build-rongxi-map.mjs --check-original
+
+Appearance-only watercolor material refinish (2026-10-30). All original geometry, positions, decorative counts and source metadata retained. The neutral paper texture was created using the built-in image generation tool. Gradient paints are deterministic. See style-manifest.json for exact reversible source preservation and provenance.json for this presentation release.

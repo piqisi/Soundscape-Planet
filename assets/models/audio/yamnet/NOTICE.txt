@@ -1,0 +1,4 @@
+YAMNet: Copyright TensorFlow Authors. Apache License 2.0.
+MediaPipe Tasks Audio 1.0.1: Copyright MediaPipe Authors. Apache License 2.0.
+Official model and SDK are unmodified. Worker.js is project-authored network-isolated integration.
+License sources and hashes: docs/MODEL_LICENSES.md

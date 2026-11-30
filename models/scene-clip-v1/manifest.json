@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "modelId": "Xenova/clip-vit-base-patch32",
+  "revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+  "license": "MIT",
+  "dtype": "q8",
+  "modelSource": "https://huggingface.co/Xenova/clip-vit-base-patch32",
+  "officialChecksumSource": "https://huggingface.co/Xenova/clip-vit-base-patch32/blob/main/onnx/vision_model_quantized.onnx",
+  "runtime": {
+    "transformersVersion": "3.8.1",
+    "onnxRuntimeVersion": "1.22.0-dev.20250409-89f8206ba4"
+  },
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 4524,
+      "sha256": "493ef57ff783e42d1530c91b53469b7fdf8db8a9c1408e86998fcb7899a4f495",
+      "sourceUrl": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/config.json",
+      "downloadUrl": "https://hf-mirror.com/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/config.json"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 520,
+      "sha256": "6f638fb9401a6d6296feff533ee7efe657b787c49f954f82f5906b36ef2a1b1f",
+      "sourceUrl": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/preprocessor_config.json",
+      "downloadUrl": "https://hf-mirror.com/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/preprocessor_config.json"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1417,
+      "sha256": "ae287015b60eb7ca1d40e726c550af1988977c24f0005f123274d52490c20d8d",
+      "sourceUrl": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/README.md",
+      "downloadUrl": "https://hf-mirror.com/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/README.md"
+    },
+    {
+      "path": "onnx/vision_model_quantized.onnx",
+      "bytes": 89117001,
+      "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "sourceUrl": "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/onnx/vision_model_quantized.onnx",
+      "downloadUrl": "https://hf-mirror.com/Xenova/clip-vit-base-patch32/resolve/6b7c523703ae26e39be4b03774966f8571c7f523/onnx/vision_model_quantized.onnx"
+    },
+    {
+      "path": "LICENSE-CLIP.txt",
+      "bytes": 1064,
+      "sha256": "987e63b32f6c89ff5160e429458a872ff048e6860b590a3912e938f9da8f14db",
+      "sourceUrl": "https://raw.githubusercontent.com/openai/CLIP/main/LICENSE",
+      "downloadUrl": "https://raw.githubusercontent.com/openai/CLIP/main/LICENSE"
+    },
+    {
+      "path": "wasm/ort-wasm-simd-threaded.mjs",
+      "bytes": 20856,
+      "sha256": "43c25054b6b9ac000f786c65545ff83a45f871e0e310e8c2f4d48a363bb66db4",
+      "sourceUrl": "https://www.npmjs.com/package/onnxruntime-web/v/1.22.0-dev.20250409-89f8206ba4",
+      "packagePath": "onnxruntime-web/dist/ort-wasm-simd-threaded.mjs"
+    },
+    {
+      "path": "wasm/ort-wasm-simd-threaded.wasm",
+      "bytes": 11133407,
+      "sha256": "f061472c6e77d6d50d079aacdc0ff9b63fee287ddd2cbf46cf62438d3891de2b",
+      "sourceUrl": "https://www.npmjs.com/package/onnxruntime-web/v/1.22.0-dev.20250409-89f8206ba4",
+      "packagePath": "onnxruntime-web/dist/ort-wasm-simd-threaded.wasm"
+    },
+    {
+      "path": "wasm/ort-wasm-simd-threaded.jsep.mjs",
+      "bytes": 44484,
+      "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9",
+      "sourceUrl": "https://www.npmjs.com/package/onnxruntime-web/v/1.22.0-dev.20250409-89f8206ba4",
+      "packagePath": "onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.mjs"
+    },
+    {
+      "path": "wasm/ort-wasm-simd-threaded.jsep.wasm",
+      "bytes": 21596019,
+      "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39",
+      "sourceUrl": "https://www.npmjs.com/package/onnxruntime-web/v/1.22.0-dev.20250409-89f8206ba4",
+      "packagePath": "onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.wasm"
+    },
+    {
+      "path": "LICENSE-ONNXRUNTIME.txt",
+      "bytes": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "sourceUrl": "https://raw.githubusercontent.com/microsoft/onnxruntime/89f8206ba4/LICENSE",
+      "downloadUrl": "https://raw.githubusercontent.com/microsoft/onnxruntime/89f8206ba4/LICENSE"
+    },
+    {
+      "path": "LICENSE-TRANSFORMERS.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "sourceUrl": "https://www.npmjs.com/package/@huggingface/transformers/v/3.8.1"
+    }
+  ]
+}

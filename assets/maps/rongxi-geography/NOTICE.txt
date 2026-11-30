@@ -1,0 +1,21 @@
+榕汐虚拟地图地理信息层 v6
+
+地图数据 © OpenStreetMap contributors，依据 ODbL 1.0 提供。
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+外围矢量数据来自 OpenFreeMap / OpenMapTiles。
+https://openfreemap.org/
+https://www.openmaptiles.org/
+
+所有地域显示名称为岭南意象的虚构命名。自然地块沿现有离线开源几何划分；道路地块由源主路的既有共端点闭合边界提取，住宅/物流/交通功能仍为虚构设定。背景分区属于游戏设计，不是行政、地籍、法定保护区或真实用地边界。源库没有建筑轮廓与高程资料，装饰楼房、树木和山形不作为地理分类依据。
+
+自然地块优先覆盖道路和背景，水域不划为住宅或产业。湿地、海面、岛屿及内孔采用源几何；外围 z12 片段按源图层和源要素身份归组。未达到交互面积阈值的小地物仍保留在底图中，但不逐个命名。
+
+此层不定位、不上传、不读取或改写玩家数据，不构成声学、生态或到访证明。
+生成源：scripts/map-style/build-rongxi-geography.mjs
+应用数据：src/features/map-geography/generated/rongxi-geography.json
+来源记录及重建摘要：provenance.json
+离线重建：node scripts/map-style/build-rongxi-geography.mjs
+只读核对：node scripts/map-style/build-rongxi-geography.mjs --check
+
+游戏探索子区：原 241 个父地块、裁剪前子区、互斥裁剪结果及局部宽度修复前结果完整保留为来源审计资料。先沿实际共边适度合并，再对虚构混合背景中的过细支尾作内部截断，并转交真正共边的相邻虚构混合背景；必要的虚构父区/展示区域调整逐片记录，不修改真实地物或玩家区域数据。不新增跨水连接，不填充原孔洞；真实自然岛群保持来源身份。小于1平方米的数值精度细缝亦逐片记录。所有填色、点击和选中轮廓共用互不重叠的实际路径。无源资料的内部分界属于虚构探索设定，不是新增道路、行政或地籍边界。原业务点位坐标、名称及身份保持。

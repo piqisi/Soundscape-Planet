@@ -1,1 +1,72 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>自然声音</title><style>body{max-width:700px;margin:60px auto;padding:24px;background:#eef3ed;color:#20382d;font-family:system-ui}section{background:white;padding:24px;margin:24px 0;border-radius:18px}audio{width:100%}a{color:#25634c}</style><h1>听见自然</h1><p>选择一段声音，点击播放。</p><section id="forest"><h2>林间白噪</h2><audio controls preload="metadata" src="audio/forest.mp3"></audio><p><a href="audio/forest.mp3">打开音频</a></p></section><section id="canyon"><h2>风穿峡谷</h2><audio controls preload="metadata" src="audio/canyon.mp3"></audio><p><a href="audio/canyon.mp3">打开音频</a></p></section></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>栖声星球</title>
+    <script>
+      const route = new URLSearchParams(location.search).get('__pages_route');
+      if (route && route.startsWith('/Soundscape-Planet/')) {
+        const target = new URL(route, location.origin);
+        if (target.origin === location.origin && target.pathname.startsWith('/Soundscape-Planet/')) {
+          history.replaceState(history.state, '', target.pathname + target.search + target.hash);
+        }
+      }
+    </script>
+  <link rel="icon" href="/Soundscape-Planet/icon.svg" type="image/svg+xml"/><link rel="manifest" href="/Soundscape-Planet/manifest.webmanifest" />  <script type="module" crossorigin src="/Soundscape-Planet/assets/index-BRhiHazb.js"></script>
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/jsx-runtime-KBq-msBo.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/useI18n-Dkdx5Xyn.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/chunk-BV7QT456-CJRRXDVG.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/catalog-B-S7uomd.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/rules-CCNSvrwL.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/three.core-DtjtRha-.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/presets-CMV-CW09.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/motion-DUAlY1bv.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/validation-rnivqxyW.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/ui-ge3phkzs.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/presets-DzCDvf0z.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/VinylPlanet-C9R0UTt6.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/dateFormat-DxDxBa55.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/recordRenderStyle-C8aWR-pJ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/context-vHkmVbZ5.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/events-156d8d12.esm-D3c5gJJd.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/react-dom-CHmfIBj7.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/dailyBay-DyBIO4Du.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/model-DP4HkTEQ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/beta-GuQ9M_H1.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/types-BbwlGoE4.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/model-CLOU7eBK.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/model-AcwczHeh.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/history-_QXQugs9.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/mapping-8pR-4S8-.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/storage-WFKVhHYo.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/storage-DzngOxE6.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/theme-uGhIJC6J.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/config-BDX7KXJZ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/geometry-hTOkh_AZ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/geometry-CZqCemOZ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/dreamy-model-manifest-1zS9XVY9.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/RecordCarouselObject-D_deLo9W.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/RecordModelVisual-6K7FQqch.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/locationText-Bm9SYeBj.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/effects-GzYRZBgc.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/lifecycle-yukmLZvt.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/SoundscapeEngine-yTGmV6AJ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/ringParkEditorLighting-DhH8aijK.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/RecordRenderEnvironment-DzGc8NID.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/recommend-D1AMo_sh.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/systemDate-BOBdt1PU.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/landscape-ErxaUQ7g.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/tuningNotes-CFCatEL5.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/EnvironmentDecoration-Dn658N0E.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/resources-9-UgMLyb.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/ResourceVisual-efz_FDYQ.js">
+  <link rel="modulepreload" crossorigin href="/Soundscape-Planet/assets/LandscapeReferenceDetails-CynEEazf.js">
+  <link rel="stylesheet" crossorigin href="/Soundscape-Planet/assets/VinylPlanet-DKtEGOzg.css">
+  <link rel="stylesheet" crossorigin href="/Soundscape-Planet/assets/LandscapeReferenceDetails-Du7Y74da.css">
+  <link rel="stylesheet" crossorigin href="/Soundscape-Planet/assets/index-BRjXmakU.css">
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

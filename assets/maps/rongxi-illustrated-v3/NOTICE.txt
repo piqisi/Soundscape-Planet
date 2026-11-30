@@ -1,0 +1,21 @@
+Rongxi illustrated map, version 3 (2026-10-30)
+
+This is a decorative refinement of the existing rongxi-illustrated-v2 map.
+All source geographic paths, road corridors, shorelines, holes, clipping,
+fictional labels, 520 tree anchors and 72 building solids are preserved.
+Original data attribution: OpenStreetMap contributors (ODbL 1.0),
+OpenFreeMap / OpenMapTiles. See provenance.json and artwork-manifest.json.
+
+The tree glyphs, building surface paint and abstract pigment patterns are
+editable original SVG artwork. Pigment marks are decorative fill materials,
+not new mapped features or ecological data. Existing AI-generated watercolor
+paper is reused by the application from rongxi-watercolor-v1.
+
+Source modules:
+  scripts/map-style/illustrated-v3-scenery.mjs
+  scripts/map-style/illustrated-v3-materials.mjs
+  scripts/map-style/build-illustrated-v3-map.mjs
+Check: node scripts/map-style/build-illustrated-v3-map.mjs --check
+Report: docs/MAP_ARTWORK_ILLUSTRATED_V3_REPORT_20261030.md
+
+No external requests, geolocation, navigation or player-data writes.

@@ -1,0 +1,1 @@
+function e(){return{yaw:0,tilt:0,velocity:0,dragging:!1,lastInteraction:0,phase:0}}function t(e,t,n,r){if(r){e.velocity=0;return}e.dragging||(e.yaw+=e.velocity*t,e.velocity*=Math.exp(-6*t),n-e.lastInteraction>2500&&(e.yaw+=t*.055)),e.phase+=t*.42}export{e as n,t};
